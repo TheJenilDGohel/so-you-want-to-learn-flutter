@@ -8,7 +8,9 @@ Each lesson’s example code will be added here after its accompanying article i
 
 ## Published lessons
 
-No lesson code has been released yet.
+[Course hub](https://jenildgohel.vercel.app/learn/flutter)
+
+- 01 — [What Is Flutter? Dart vs Flutter for Beginners](https://jenildgohel.vercel.app/learn/flutter/01-what-is-flutter) · [Example code](01-what-is-flutter/) · [Medium](https://thejenildgohel.medium.com/what-is-flutter-dart-vs-flutter-for-beginners-12f05ba888cc)
 
 ## Follow the course author
 

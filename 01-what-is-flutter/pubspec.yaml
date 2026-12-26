@@ -1,0 +1,12 @@
+name: chapter01_check
+description: Flutter course chapter 01 widget example.
+publish_to: none
+version: 0.0.1
+environment:
+  sdk: ^3.14.4
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
